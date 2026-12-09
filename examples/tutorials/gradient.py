@@ -116,7 +116,6 @@ gridding_opts = {
 # Create the Simulation
 # ---------------------
 
-# To run in parallel as a script, use an `if __name__ == "__main__":` guard.
 simulation = emg3d.simulations.Simulation(
     name="Initial Model",    # A name for this simulation
     survey=survey,           # Our survey instance

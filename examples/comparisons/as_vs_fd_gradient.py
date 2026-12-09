@@ -108,7 +108,6 @@ gridding_opts = {
 
 data_grid = emg3d.construct_mesh(**gridding_opts)
 
-# To run in parallel as a script, use an `if __name__ == "__main__":` guard.
 # Define a simulation for the data.
 simulation_data = emg3d.simulations.Simulation(
     name='Data for Gradient Test',

@@ -155,7 +155,6 @@ axs[3].plot(src_coords[2], src_coords[1], 'r*')
 # Create the Simulation
 # ---------------------
 
-# To run in parallel as a script, use an `if __name__ == "__main__":` guard.
 simulation = emg3d.simulations.Simulation(
     name="Initial Model",
     survey=survey,
