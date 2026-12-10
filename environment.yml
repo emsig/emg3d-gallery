@@ -4,7 +4,7 @@ channels:
   - conda-forge
 
 dependencies:
-  - "libblas=*=*mkl"
+  - python-gil
   - emg3d>=1.8.3
   - xarray>2024.06
   - discretize
@@ -17,6 +17,5 @@ dependencies:
   - pooch
   - sphinx-design>=0.8
   - pydata-sphinx-theme
-  - mkl-service
   - tqdm
   - memory_profiler

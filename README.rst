@@ -23,7 +23,7 @@ To create the gallery:
 
 .. code-block:: console
 
-    make install
+    make install  # or make install-mkl
     conda activate emg3d-gallery
     make html
 
