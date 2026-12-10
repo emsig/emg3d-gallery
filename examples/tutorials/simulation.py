@@ -258,7 +258,9 @@ simulation
 #
 # This computes all results in parallel; in this case six models, three sources
 # times two frequencies. You can change the number of workers at any time by
-# setting ``simulation.max_workers``.
+# setting ``simulation.max_workers``. If you run this example as a Python
+# script, protect it with ``if __name__ == "__main__":``, see
+# :ref:`emg3d:high-level-usage`.
 
 simulation.compute(observed=True, min_offset=500)
 

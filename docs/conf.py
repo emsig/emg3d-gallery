@@ -19,6 +19,9 @@ numpydoc_show_class_members = False
 # Todo settings
 todo_include_todos = True
 
+# Sphinx-design settings: use card-header/card-footer, not ^^^/+++
+sd_card_legacy_separators = False
+
 # Sphinx gallery configuration
 sphinx_gallery_conf = {
     'examples_dirs': [

@@ -14,6 +14,7 @@ for more details regarding the adjoint-state gradient.)
 
 """
 import emg3d
+import operator
 import itertools
 import numpy as np
 import matplotlib.pyplot as plt
@@ -177,8 +178,8 @@ as_grad[:, :, comp_grid.cell_centers_z > -2000] = np.nan
 #         \left(\nabla_p J \left(\textbf{p}\right)\right)_{FD} =
 #         \frac{J(\textbf{p}+\epsilon) - J(\textbf{p})}{\epsilon} \ .
 #
-# Define a fct to compute FD gradient for one cell
-# ''''''''''''''''''''''''''''''''''''''''''''''''
+# Define a fct to create a FD simulation for one cell
+# '''''''''''''''''''''''''''''''''''''''''''''''''''
 
 # Define epsilon (some small conductivity value, S/m).
 epsilon = 0.0001
@@ -187,8 +188,8 @@ epsilon = 0.0001
 iy = comp_grid.shape_cells[1]//2
 
 
-def comp_fd_grad(ixiz):
-    """Compute forward-FD gradient for one cell."""
+def fd_simulation(ixiz):
+    """Create a simulation with epsilon added to one cell."""
 
     # Copy the computational model.
     fd_model = comp_model.copy()
@@ -197,26 +198,28 @@ def comp_fd_grad(ixiz):
     fd_model.property_x[ixiz[0], iy, ixiz[1]] += epsilon
 
     # Create a new simulation with this model
-    simulation_fd = emg3d.simulations.Simulation(
+    return emg3d.simulations.Simulation(
         name='FD Gradient Test',
         survey=survey, model=fd_model, gridding='same',
         max_workers=1, solver_opts={'verb': 1},
         receiver_interpolation='linear',  # For proper adjoint-state gradient
+        tqdm_opts=False,  # Switch-off progress bar in this case
     )
-
-    # Switch-of progress bar in this case
-    simulation_fd._tqdm_opts['disable'] = True
-
-    # Get misfit
-    fd_data_misfit = simulation_fd.misfit
-
-    # Return gradient
-    return float((fd_data_misfit - data_misfit)/epsilon)
 
 
 ###############################################################################
 # Loop over all required cells
 # ''''''''''''''''''''''''''''
+#
+# We create one simulation per cell, and compute their misfits in parallel.
+# The function that runs in parallel is ``operator.attrgetter('misfit')``,
+# which returns ``simulation.misfit``. It is not defined in this example, but
+# in the standard library, so the worker processes can find it with any start
+# method (``'fork'``, ``'forkserver'``, or ``'spawn'``), also if you run this
+# example in a Jupyter notebook. (A function defined here, in the example, is
+# not found by the worker processes if they are started with ``'spawn'``, the
+# default on macOS and Windows, or with ``'forkserver'``, the default on Linux
+# with Python 3.14+.)
 
 # Initiate FD gradient.
 fd_grad = np.zeros_like(as_grad)
@@ -227,16 +230,16 @@ ixiz = list(itertools.product(
     range(len(comp_grid.cell_centers_z[comp_grid.cell_centers_z < -2000])))
 )
 
-# Wrap it asynchronously
-out = emg3d._multiprocessing.process_map(
-        comp_fd_grad,
-        ixiz,
+# Compute the misfits in parallel.
+fd_misfit = emg3d._multiprocessing.process_map(
+        operator.attrgetter('misfit'),
+        [fd_simulation(i) for i in ixiz],
         max_workers=4,  # Adjust max worker here!
 )
 
 # Collect result
 for i, (ix, iz) in enumerate(ixiz):
-    fd_grad[ix, iy, iz] = out[i]
+    fd_grad[ix, iy, iz] = (fd_misfit[i] - data_misfit)/epsilon
 
 
 ###############################################################################

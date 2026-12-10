@@ -150,7 +150,7 @@ for fi, freq in enumerate(Fourier.freq_compute[::-1]):
     )
 
     # Store response at receivers.
-    data[-fi-1] = efield.get_receiver(rec_coo)
+    data[-fi-1] = efield.get_receiver(rec_coo)[0]
 
     # Store some info in the log.
     log[str(int(freq*1e6))] = {

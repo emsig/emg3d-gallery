@@ -23,50 +23,53 @@ Gallery
     .. grid-item-card::
         :img-top: tutorials/images/sphx_glr_minimum_example_001.png
 
-        Tutorials
-        ^^^^^^^^^
+        .. card-header::
+
+            Tutorials
 
         How to use emg3d. A good place to get started.
 
-        +++
+        .. card-footer::
 
-        .. button-ref:: sphx_glr_gallery_tutorials
-            :expand:
-            :color: info
-            :click-parent:
+            .. button-ref:: sphx_glr_gallery_tutorials
+                :expand:
+                :color: info
+                :click-parent:
 
-            To the tutorials
+                To the tutorials
 
     .. grid-item-card::
         :img-top: comparisons/images/sphx_glr_as_vs_fd_gradient_001.png
 
-        Comparisons
-        ^^^^^^^^^^^
+        .. card-header::
+
+            Comparisons
 
         Comparing emg3d to other codes, and different methods to each other.
 
-        +++
+        .. card-footer::
 
-        .. button-ref:: sphx_glr_gallery_comparisons
-            :expand:
-            :color: info
-            :click-parent:
+            .. button-ref:: sphx_glr_gallery_comparisons
+                :expand:
+                :color: info
+                :click-parent:
 
-            To the comparisons
+                To the comparisons
 
     .. grid-item-card::
         :img-top: models/images/sphx_glr_SEG-EAGE_3D_salt_model_001.png
 
-        Models
-        ^^^^^^
+        .. card-header::
+
+            Models
 
         Electrical subsurface models.
 
-        +++
+        .. card-footer::
 
-        .. button-ref:: sphx_glr_gallery_models
-            :expand:
-            :color: info
-            :click-parent:
+            .. button-ref:: sphx_glr_gallery_models
+                :expand:
+                :color: info
+                :click-parent:
 
-            To the models
+                To the models
