@@ -41,7 +41,7 @@ example:
 	cd docs && sphinx-build -D sphinx_gallery_conf.filename_pattern=$(FILE) -b html -d _build/doctrees . _build/html
 
 preview:
-	xdg-open docs/_build/html/index.html
+	python -c "import pathlib, webbrowser; webbrowser.open(pathlib.Path('docs/_build/html/index.html').resolve().as_uri())"
 
 linkcheck:
 	cd docs && make linkcheck
