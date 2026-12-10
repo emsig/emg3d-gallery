@@ -1,0 +1,61 @@
+
+:orphan:
+
+.. _sphx_glr_gallery_comparisons_sg_execution_times:
+
+
+Computation times
+=================
+**03:25.747** total execution time for 9 files **from gallery/comparisons**:
+
+.. container::
+
+  .. raw:: html
+
+    <style scoped>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" rel="stylesheet" />
+    </style>
+    <script src="https://code.jquery.com/jquery-3.7.0.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script type="text/javascript" class="init">
+    $(document).ready( function () {
+        $('table.sg-datatable').DataTable({order: [[1, 'desc']]});
+    } );
+    </script>
+
+  .. list-table::
+   :header-rows: 1
+   :class: table table-striped sg-datatable
+
+   * - Example
+     - Time
+     - Mem (MB)
+   * - :ref:`sphx_glr_gallery_comparisons_1D_VTI_empymod.py` (``1D_VTI_empymod.py``)
+     - 00:43.628
+     - 631.0
+   * - :ref:`sphx_glr_gallery_comparisons_as_vs_fd_gradient.py` (``as_vs_fd_gradient.py``)
+     - 00:42.192
+     - 234.2
+   * - :ref:`sphx_glr_gallery_comparisons_2D_triaxial_MARE2DEM.py` (``2D_triaxial_MARE2DEM.py``)
+     - 00:23.267
+     - 280.5
+   * - :ref:`sphx_glr_gallery_comparisons_magnetic_source_duality.py` (``magnetic_source_duality.py``)
+     - 00:18.865
+     - 233.6
+   * - :ref:`sphx_glr_gallery_comparisons_1D_VTI_empymod_Laplace.py` (``1D_VTI_empymod_Laplace.py``)
+     - 00:16.488
+     - 286.2
+   * - :ref:`sphx_glr_gallery_comparisons_magnetic_permeability.py` (``magnetic_permeability.py``)
+     - 00:15.965
+     - 233.6
+   * - :ref:`sphx_glr_gallery_comparisons_magnetic_source_el_loop.py` (``magnetic_source_el_loop.py``)
+     - 00:15.244
+     - 233.7
+   * - :ref:`sphx_glr_gallery_comparisons_magnetic_field.py` (``magnetic_field.py``)
+     - 00:15.191
+     - 264.9
+   * - :ref:`sphx_glr_gallery_comparisons_3D_triaxial_SimPEG.py` (``3D_triaxial_SimPEG.py``)
+     - 00:14.906
+     - 233.7
