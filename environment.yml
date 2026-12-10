@@ -15,7 +15,7 @@ dependencies:
   - sphinx-gallery>=0.16
   - numpydoc
   - pooch
-  - sphinx-design
+  - sphinx-design>=0.8
   - pydata-sphinx-theme
   - mkl-service
   - tqdm
