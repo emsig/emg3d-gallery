@@ -49,20 +49,21 @@ linkcheck:
 linkcheck-noplot:
 	cd docs && make linkcheck-noplot
 
-.ONESHELL:
+# One shell for all steps, so that the git commands run inside tmp/ (works
+# with any make, unlike .ONESHELL, which requires GNU make >= 3.82). Stops at
+# the first error, so nothing ever runs in the repository itself.
 deploy:
-	mkdir tmp
-	cp -r docs/_build/html/* tmp/.
-	cp -r .git tmp/.
-	cd tmp/
-	touch .nojekyll
-	git branch -D gh-pages &>/dev/null
-	git checkout --orphan gh-pages
-	git add --all
-	git commit -m 'Update gallery'
-	git push -f --set-upstream origin gh-pages
-	cd ..
-	rm -rf tmp/
+	rm -rf tmp/ && mkdir tmp && \
+	cp -r docs/_build/html/* tmp/. && \
+	cp -r .git tmp/. && \
+	cd tmp/ && \
+	touch .nojekyll && \
+	{ git branch -D gh-pages >/dev/null 2>&1 || true; } && \
+	git checkout --orphan gh-pages && \
+	git add --all && \
+	git commit -m 'Update gallery' && \
+	git push -f --set-upstream origin gh-pages && \
+	cd .. && rm -rf tmp/
 
 clean:
 	rm -rf docs/gallery/*/ docs/gallery/*.zip docs/_build/
