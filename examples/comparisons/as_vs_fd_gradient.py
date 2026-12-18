@@ -152,7 +152,6 @@ simulation_as = emg3d.simulations.Simulation(
     model=comp_model,
     gridding='same',  # Same grid as for input model.
     max_workers=4,    # For parallel workers, adjust if you have more.
-    receiver_interpolation='linear',  # For proper adjoint-state gradient
 )
 
 simulation_as
@@ -202,7 +201,6 @@ def fd_simulation(ixiz):
         name='FD Gradient Test',
         survey=survey, model=fd_model, gridding='same',
         max_workers=1, solver_opts={'verb': 1},
-        receiver_interpolation='linear',  # For proper adjoint-state gradient
         tqdm_opts=False,  # Switch-off progress bar in this case
     )
 
