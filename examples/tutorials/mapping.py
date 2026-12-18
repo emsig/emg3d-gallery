@@ -142,7 +142,7 @@ ax.plot(off/1e3, rec_lg_res.imag, 'C1-', label='Imag[log10(ρ)]-model')
 # Log_10(conductivity)-model.
 ax.plot(off/1e3, rec_lg_con.real, 'C2-.', label='Real[log10(σ)]-model')
 ax.plot(off/1e3, rec_lg_con.imag, 'C3-.', label='Imag[log10(σ)]-model')
-  
+
 ax.set_xlabel('Offset (km)')
 ax.set_ylabel('Ex (V/m)')
 ax.set_yscale('symlog', linthresh=1e-17)
