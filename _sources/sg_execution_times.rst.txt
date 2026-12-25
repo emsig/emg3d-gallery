@@ -1,0 +1,106 @@
+
+:orphan:
+
+.. _sphx_glr_sg_execution_times:
+
+
+Computation times
+=================
+**12:17.926** total execution time for 24 files **from all galleries**:
+
+.. container::
+
+  .. raw:: html
+
+    <style scoped>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" rel="stylesheet" />
+    </style>
+    <script src="https://code.jquery.com/jquery-3.7.0.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script type="text/javascript" class="init">
+    $(document).ready( function () {
+        $('table.sg-datatable').DataTable({order: [[1, 'desc']]});
+    } );
+    </script>
+
+  .. list-table::
+   :header-rows: 1
+   :class: table table-striped sg-datatable
+
+   * - Example
+     - Time
+     - Mem (MB)
+   * - :ref:`sphx_glr_gallery_inversion_inversion_pygimli.py` (``../examples/inversion/inversion_pygimli.py``)
+     - 01:28.435
+     - 263.1
+   * - :ref:`sphx_glr_gallery_inversion_inversion_simpeg.py` (``../examples/inversion/inversion_simpeg.py``)
+     - 01:27.106
+     - 376.6
+   * - :ref:`sphx_glr_gallery_tutorials_gradient.py` (``../examples/tutorials/gradient.py``)
+     - 00:51.941
+     - 737.4
+   * - :ref:`sphx_glr_gallery_tutorials_simulation.py` (``../examples/tutorials/simulation.py``)
+     - 00:42.409
+     - 423.7
+   * - :ref:`sphx_glr_gallery_models_SEG-EAGE_3D_salt_model.py` (``../examples/models/SEG-EAGE_3D_salt_model.py``)
+     - 00:42.092
+     - 3616.1
+   * - :ref:`sphx_glr_gallery_comparisons_1D_VTI_empymod.py` (``../examples/comparisons/1D_VTI_empymod.py``)
+     - 00:41.835
+     - 806.5
+   * - :ref:`sphx_glr_gallery_comparisons_as_vs_fd_gradient.py` (``../examples/comparisons/as_vs_fd_gradient.py``)
+     - 00:40.990
+     - 214.0
+   * - :ref:`sphx_glr_gallery_tutorials_timedomain.py` (``../examples/tutorials/timedomain.py``)
+     - 00:38.858
+     - 266.7
+   * - :ref:`sphx_glr_gallery_tutorials_parameter_tests.py` (``../examples/tutorials/parameter_tests.py``)
+     - 00:35.429
+     - 220.7
+   * - :ref:`sphx_glr_gallery_tutorials_check_calc_domain.py` (``../examples/tutorials/check_calc_domain.py``)
+     - 00:33.226
+     - 439.3
+   * - :ref:`sphx_glr_gallery_tutorials_total_vs_ps_field.py` (``../examples/tutorials/total_vs_ps_field.py``)
+     - 00:27.715
+     - 233.0
+   * - :ref:`sphx_glr_gallery_tutorials_cli.py` (``../examples/tutorials/cli.py``)
+     - 00:25.425
+     - 213.8
+   * - :ref:`sphx_glr_gallery_tutorials_layered.py` (``../examples/tutorials/layered.py``)
+     - 00:22.625
+     - 221.7
+   * - :ref:`sphx_glr_gallery_comparisons_2D_triaxial_MARE2DEM.py` (``../examples/comparisons/2D_triaxial_MARE2DEM.py``)
+     - 00:21.392
+     - 213.8
+   * - :ref:`sphx_glr_gallery_tutorials_minimum_example.py` (``../examples/tutorials/minimum_example.py``)
+     - 00:18.856
+     - 433.1
+   * - :ref:`sphx_glr_gallery_comparisons_magnetic_source_duality.py` (``../examples/comparisons/magnetic_source_duality.py``)
+     - 00:17.815
+     - 379.3
+   * - :ref:`sphx_glr_gallery_comparisons_1D_VTI_empymod_Laplace.py` (``../examples/comparisons/1D_VTI_empymod_Laplace.py``)
+     - 00:15.312
+     - 278.3
+   * - :ref:`sphx_glr_gallery_comparisons_magnetic_permeability.py` (``../examples/comparisons/magnetic_permeability.py``)
+     - 00:15.098
+     - 213.8
+   * - :ref:`sphx_glr_gallery_comparisons_3D_triaxial_SimPEG.py` (``../examples/comparisons/3D_triaxial_SimPEG.py``)
+     - 00:14.268
+     - 226.7
+   * - :ref:`sphx_glr_gallery_comparisons_magnetic_field.py` (``../examples/comparisons/magnetic_field.py``)
+     - 00:13.999
+     - 213.8
+   * - :ref:`sphx_glr_gallery_comparisons_magnetic_source_el_loop.py` (``../examples/comparisons/magnetic_source_el_loop.py``)
+     - 00:13.762
+     - 221.7
+   * - :ref:`sphx_glr_gallery_models_GemPy-I.py` (``../examples/models/GemPy-I.py``)
+     - 00:13.109
+     - 251.3
+   * - :ref:`sphx_glr_gallery_tutorials_mapping.py` (``../examples/tutorials/mapping.py``)
+     - 00:11.286
+     - 287.4
+   * - :ref:`sphx_glr_gallery_models_GemPy-II.py` (``../examples/models/GemPy-II.py``)
+     - 00:04.944
+     - 213.8
