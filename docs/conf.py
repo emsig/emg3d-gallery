@@ -26,11 +26,13 @@ sd_card_legacy_separators = False
 sphinx_gallery_conf = {
     'examples_dirs': [
         '../examples/tutorials',
+        '../examples/inversion',
         '../examples/comparisons',
         '../examples/models',
     ],
     'gallery_dirs': [
         'gallery/tutorials',
+        'gallery/inversion',
         'gallery/comparisons',
         'gallery/models',
     ],

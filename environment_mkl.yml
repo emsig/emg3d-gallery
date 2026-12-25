@@ -1,13 +1,18 @@
 name: emg3d-gallery
 
 channels:
+  - gimli
   - conda-forge
 
 dependencies:
+  - python-gil=3.13
   - "libblas=*=*mkl"
   - emg3d>=1.10.0
   - xarray>2024.06
-  - discretize
+  - discretize=0.12.0  # Required by inversion_ideas
+  - pymatsolver=0.4.0   # Required by inversion_ideas
+  - simpeg=0.25         # Required by inversion_ideas
+  - pgcore>=1.6         # For pyGIMLi; from conda only for Linux and macOS
   - h5py
   - matplotlib
   - scooby
@@ -20,3 +25,8 @@ dependencies:
   - mkl-service
   - tqdm
   - memory_profiler
+  - pip
+  - pip:
+    # pyGIMLi from pip, as its conda package requires an older SciPy than emg3d
+    - pygimli>=1.6.1
+    - inversion_ideas @ git+https://github.com/simpeg/inversion-design-ideas@v0.0.1
