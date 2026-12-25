@@ -14,10 +14,11 @@ Gallery
    :hidden:
 
    tutorials/index
+   inversion/index
    comparisons/index
    models/index
 
-.. grid:: 1 2 3 3
+.. grid:: 1 2 2 2
     :gutter: 2
 
     .. grid-item-card::
@@ -37,6 +38,24 @@ Gallery
                 :click-parent:
 
                 To the tutorials
+
+    .. grid-item-card::
+        :img-top: inversion/images/sphx_glr_inversion_simpeg_001.png
+
+        .. card-header::
+
+            Inversion
+
+        Using emg3d as forward modeller in inversion frameworks.
+
+        .. card-footer::
+
+            .. button-ref:: sphx_glr_gallery_inversion
+                :expand:
+                :color: info
+                :click-parent:
+
+                To the inversions
 
     .. grid-item-card::
         :img-top: comparisons/images/sphx_glr_as_vs_fd_gradient_001.png

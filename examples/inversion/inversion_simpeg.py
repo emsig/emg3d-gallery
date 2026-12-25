@@ -50,6 +50,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import BoundaryNorm, ListedColormap, LogNorm
 from scipy.sparse import csr_array, eye_array
 from scipy.sparse.linalg import LinearOperator
+# sphinx_gallery_thumbnail_number = 3
 
 # We limit the conjugate gradient iterations on purpose, no need for a warning.
 warnings.filterwarnings('ignore', message='Conjugate gradient',

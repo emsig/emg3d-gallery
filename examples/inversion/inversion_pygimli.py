@@ -33,6 +33,7 @@ import pygimli as pg
 import matplotlib.pyplot as plt
 from matplotlib.colors import BoundaryNorm, ListedColormap, LogNorm
 from scipy.sparse import csr_array, eye_array
+# sphinx_gallery_thumbnail_number = 3
 
 
 ###############################################################################
